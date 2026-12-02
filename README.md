@@ -28,7 +28,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 
 | Category | Current decision |
 |---|---|
-| Scope | An entire fantasy world |
+| Scope | One connected fantasy planet as the primary world |
 | World style | Hybrid Fantasy: grounded daily life with genuinely wondrous elements |
 | Atmosphere | Peaceful, Cozy, and Whimsical |
 | Civilization | Medieval + Magic |
@@ -37,7 +37,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Social arrangement | Integrated World: different peoples commonly share settlements |
 | Magic origin | Natural Magic |
 
-See [World Identity](docs/01-world-identity.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
+See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
 ## Design principles
 
