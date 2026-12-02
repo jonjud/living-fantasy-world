@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, and Earth-like baseline climate with fantastical anomalies, and four regionally varied seasons confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, Earth-like baseline climate with fantastical anomalies, four regionally varied seasons, and Earth-like day/night with possible local anomalies confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -43,6 +43,16 @@ However, the seasons do not need to feel identical across the planet. Their dura
 
 The four-season framework is a planetary convention, not a requirement that every region experience four equally distinct seasons. The exact length of the year, duration of each season, calendar, and regional seasonal patterns remain undecided.
 
+### Day and night
+
+**Selected direction: Earth-like day/night cycle with room for local anomalies.**
+
+The ordinary rhythm of the planet follows a familiar pattern of sunrise, daylight, sunset, and night. Day and night should be understandable and dependable foundations for daily life, biological rhythms, and the passage of time.
+
+However, the world may contain naturally occurring local or regional phenomena that make daylight or darkness behave unusually. Possibilities might include places where twilight lasts unusually long, or regions where the length of daylight differs noticeably from the norm. These are examples only; no specific location or phenomenon has been established.
+
+The baseline remains familiar rather than globally unusual. The physical or magical causes, frequency, boundaries, and limits of any such anomalies remain undecided. This decision does not establish multi-day daylight or multi-day night as a planetary norm.
+
 ## 3. World scale
 
 **Selected direction: Vast World.**
@@ -52,6 +62,7 @@ The planet is intended to be immense, with extensive regions and distant lands b
 Vastness is not only a matter of map dimensions. It should create a sense of genuine distance, regional distinction, discovery, and incomplete knowledge.
 
 Design implications:
+
 - Distant regions may have limited contact with one another.
 - Cultures and settlements can develop distinct local identities.
 - Some places may be poorly mapped, misunderstood, or not yet explored by the societies known to the player.
@@ -76,16 +87,19 @@ These vast oceans create meaningful distances between continents and give the pl
 ## 5. What this decision does—and does not—mean
 
 It means:
+
 - The main setting is one planet.
 - Continents and regions are connected through shared geography, climate, oceans, and ecosystems.
 - Travel between distant places is fundamentally travel across the same world.
 - The world should be designed as a coherent planetary environment, not as a collection of disconnected adventure stages.
 
 It does **not** yet decide:
+
 - The planet's size, shape beyond a conventional planet, or physical parameters.
 - The names, exact shapes, relative sizes, and precise positions of the eight continents. Their broad distribution around the planet is confirmed, but the detailed map is not.
 - The exact number, names, boundaries, and locations of the major oceans; the world will have a few vast major oceans, but their detailed arrangement is undecided.
 - The precise climate map, length of the year, duration of each season, regional seasonal patterns, and specific locations or causes of extraordinary climatic anomalies.
+- The exact length of a day, axial rotation parameters, or the physical causes and limits of local daylight or darkness anomalies.
 - The number of moons or other celestial bodies.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
@@ -102,6 +116,7 @@ However, other realms are not the structural basis of the main world. Their exis
 Worldbuilding should begin with the planet as a connected environment.
 
 Future design should consider:
+
 - Climate and latitude.
 - Ocean currents and major waterways.
 - Mountain ranges and watersheds.
@@ -115,6 +130,6 @@ These are future design considerations, not established map facts.
 ## 8. Next questions
 
 1. What are the shapes, relative sizes, and precise positions of the eight continents?
-2. How long is the planet's year, and how do axial tilt, rotation, and orbit shape its four seasons?
-3. How does Natural Magic influence planetary ecology, geology, and climate?
+2. How long is the planet's year and day, and how do axial tilt, rotation, and orbit shape its seasons and daylight?
+3. How does Natural Magic influence planetary ecology, geology, climate, and local day/night anomalies?
 4. What is the world's relationship with its sky, sun, moon, and stars?
