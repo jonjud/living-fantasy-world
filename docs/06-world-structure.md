@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model and hybrid geography direction confirmed  
+**Status:** Planetary-world model, hybrid geography, and vast scale confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -23,7 +23,25 @@ The guiding principle is **believable foundations, fantastical exceptions**. A w
 
 The exact causes of extraordinary geography—including any relationship to Natural Magic—remain undecided.
 
-## 3. What this decision does—and does not—mean
+## 3. World scale
+
+**Selected direction: Vast World.**
+
+The planet is intended to be immense, with extensive regions and distant lands beyond the reach of ordinary knowledge or travel. The world should contain more places, environments, communities, and histories than any one person could reasonably experience in a lifetime.
+
+Vastness is not only a matter of map dimensions. It should create a sense of genuine distance, regional distinction, discovery, and incomplete knowledge.
+
+Design implications:
+- Distant regions may have limited contact with one another.
+- Cultures and settlements can develop distinct local identities.
+- Some places may be poorly mapped, misunderstood, or not yet explored by the societies known to the player.
+- Travel across the world should carry a sense of distance and preparation.
+- A player's life can feel complete without visiting every region.
+- The world must have its own continuity; unexplored places are not simply empty spaces waiting for the player.
+
+The exact physical size, number of continents, travel times, population distribution, and map boundaries remain undecided. Vastness should not be interpreted as a requirement to fill every region with content or simulation.
+
+## 4. What this decision does—and does not—mean
 
 It means:
 - The main setting is one planet.
@@ -39,13 +57,13 @@ It does **not** yet decide:
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
 - The world's cosmology or creation story.
 
-## 4. Other realms
+## 5. Other realms
 
 Choosing a single-planet primary world does not require removing other realms or dimensions from the setting's wider cosmology.
 
 However, other realms are not the structural basis of the main world. Their existence, nature, accessibility, and relationship to Natural Magic remain undecided.
 
-## 5. Design implications
+## 6. Design implications
 
 Worldbuilding should begin with the planet as a connected environment.
 
@@ -60,7 +78,7 @@ Future design should consider:
 
 These are future design considerations, not established map facts.
 
-## 6. Next questions
+## 7. Next questions
 
 1. What is the broad geographic composition of the planet?
 2. How many major continents or landmasses should it have?
