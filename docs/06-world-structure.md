@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, and Earth-like baseline climate with fantastical anomalies confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, and Earth-like baseline climate with fantastical anomalies, and four regionally varied seasons confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -32,6 +32,16 @@ The planet will have a broadly familiar climate structure: polar and cold region
 However, this baseline does not restrict the world to Earth's climate or weather. Naturally occurring magical or otherwise extraordinary phenomena may create unusual local or regional conditions—for example, a persistently mist-covered valley, an unexpectedly warm highland, or a place with unusual seasonal behavior. These examples are possibilities, not confirmed locations.
 
 Such exceptions should feel like genuine parts of the planet's natural systems. Their causes, frequency, limits, and relationship to Natural Magic remain undecided.
+
+### Seasonal structure
+
+**Selected direction: Four seasons with regional variation.**
+
+The planet follows a familiar four-season framework: Spring, Summer, Autumn, and Winter. These seasons provide a shared, understandable rhythm for the passage of the year.
+
+However, the seasons do not need to feel identical across the planet. Their duration, intensity, and local expression may vary by latitude, elevation, ocean influence, and regional climate. Some regions may experience a long winter, while others may have a prolonged summer or a pronounced wet season within the broader seasonal cycle.
+
+The four-season framework is a planetary convention, not a requirement that every region experience four equally distinct seasons. The exact length of the year, duration of each season, calendar, and regional seasonal patterns remain undecided.
 
 ## 3. World scale
 
@@ -75,7 +85,7 @@ It does **not** yet decide:
 - The planet's size, shape beyond a conventional planet, or physical parameters.
 - The names, exact shapes, relative sizes, and precise positions of the eight continents. Their broad distribution around the planet is confirmed, but the detailed map is not.
 - The exact number, names, boundaries, and locations of the major oceans; the world will have a few vast major oceans, but their detailed arrangement is undecided.
-- The precise climate map, seasonal calendar, and specific locations or causes of extraordinary climatic anomalies.
+- The precise climate map, length of the year, duration of each season, regional seasonal patterns, and specific locations or causes of extraordinary climatic anomalies.
 - The number of moons or other celestial bodies.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
@@ -105,6 +115,6 @@ These are future design considerations, not established map facts.
 ## 8. Next questions
 
 1. What are the shapes, relative sizes, and precise positions of the eight continents?
-2. How do the planet's axial tilt, rotation, and orbit shape its seasons and climate?
+2. How long is the planet's year, and how do axial tilt, rotation, and orbit shape its four seasons?
 3. How does Natural Magic influence planetary ecology, geology, and climate?
 4. What is the world's relationship with its sky, sun, moon, and stars?
