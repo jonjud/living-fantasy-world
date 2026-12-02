@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model confirmed; geography TBD  
+**Status:** Planetary-world model and hybrid geography direction confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -11,7 +11,19 @@ Its physical geography is connected as a single world: landmasses, oceans, mount
 
 This is the selected foundation for the world map and its geography.
 
-## 2. What this decision does—and does not—mean
+## 2. Geographic style
+
+**Selected direction: Hybrid Geography.**
+
+The planet's underlying geography should be broadly understandable and coherent, drawing on familiar natural processes and patterns found on Earth. Continents, oceans, mountain systems, climates, rivers, and biomes should relate to one another in ways that make the world feel like a real place.
+
+At the same time, the world is fantasy. Naturally occurring extraordinary landscapes and phenomena are welcome: for example, luminous seas, unusually immense forests, or naturally floating landforms. These are illustrative possibilities, not confirmed locations or required features.
+
+The guiding principle is **believable foundations, fantastical exceptions**. A wondrous feature should feel like part of the world's nature, with a place in its ecology or natural history, rather than a random decoration.
+
+The exact causes of extraordinary geography—including any relationship to Natural Magic—remain undecided.
+
+## 3. What this decision does—and does not—mean
 
 It means:
 - The main setting is one planet.
@@ -27,13 +39,13 @@ It does **not** yet decide:
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
 - The world's cosmology or creation story.
 
-## 3. Other realms
+## 4. Other realms
 
 Choosing a single-planet primary world does not require removing other realms or dimensions from the setting's wider cosmology.
 
 However, other realms are not the structural basis of the main world. Their existence, nature, accessibility, and relationship to Natural Magic remain undecided.
 
-## 4. Design implications
+## 5. Design implications
 
 Worldbuilding should begin with the planet as a connected environment.
 
@@ -48,7 +60,7 @@ Future design should consider:
 
 These are future design considerations, not established map facts.
 
-## 5. Next questions
+## 6. Next questions
 
 1. What is the broad geographic composition of the planet?
 2. How many major continents or landmasses should it have?
