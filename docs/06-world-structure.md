@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, and eight major continents confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, and broadly dispersed continental arrangement confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -49,7 +49,9 @@ The planet will have eight major continents. This establishes the broad count of
 
 The eight-continent decision does not prevent the world from also having many islands, archipelagos, peninsulas, inland seas, and smaller landmasses. Whether any of these should be considered subcontinents or distinct geographic regions can be decided when the map takes shape.
 
-The continents should not be designed as eight isolated theme zones. Their climates, coastlines, mountain systems, ecosystems, trade routes, and histories should make sense as parts of one connected planet.
+The continents should be broadly distributed around the planet, with oceans separating the major landmasses. They are not intended to form one tightly clustered group or a single dominant supercontinent with several minor satellites. This is a broad arrangement principle, not a finalized map: exact positions, coastlines, distances, and shapes remain undecided.
+
+The oceans create meaningful distances between continents, while islands and archipelagos may provide intermediate stepping stones, habitats, and routes. The continents should not be designed as eight isolated theme zones. Their climates, coastlines, mountain systems, ecosystems, trade routes, and histories should make sense as parts of one connected planet.
 
 ## 5. What this decision does—and does not—mean
 
@@ -61,7 +63,7 @@ It means:
 
 It does **not** yet decide:
 - The planet's size, shape beyond a conventional planet, or physical parameters.
-- The names, exact shapes, relative sizes, and arrangement of the eight continents.
+- The names, exact shapes, relative sizes, and precise positions of the eight continents. Their broad distribution around the planet is confirmed, but the detailed map is not.
 - The number of oceans, moons, or other celestial bodies.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
@@ -90,8 +92,7 @@ These are future design considerations, not established map facts.
 
 ## 8. Next questions
 
-1. What is the broad geographic composition of the planet?
-2. What are the shapes, relative sizes, and positions of the eight continents?
+1. What are the shapes, relative sizes, and precise positions of the eight continents?
 3. What makes its natural history and geography distinct from Earth's?
 4. How does Natural Magic influence planetary ecology and geological features?
 5. What is the world's relationship with its sky, sun, moon, and stars?
