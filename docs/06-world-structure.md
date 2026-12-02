@@ -61,7 +61,7 @@ It means:
 
 It does **not** yet decide:
 - The planet's size, shape beyond a conventional planet, or physical parameters.
-- The number, names, or arrangement of continents.
+- The names, exact shapes, relative sizes, and arrangement of the eight continents.
 - The number of oceans, moons, or other celestial bodies.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
