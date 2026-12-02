@@ -36,6 +36,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Peoples and species | Classic fantasy peoples plus original creations |
 | Social arrangement | Integrated World: different peoples commonly share settlements |
 | Magic origin | Natural Magic |
+| Geography | Hybrid: coherent natural foundations with fantastical features |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
