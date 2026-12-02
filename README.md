@@ -40,6 +40,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | World scale | Vast: immense planet with distant, distinct, and not fully known regions |
 | Major continents | Eight, broadly distributed around the planet and separated by oceans |
 | Major oceans | A few vast major oceans; exact number and arrangement TBD |
+| Climate | Earth-like baseline climate zones with naturally occurring fantastical anomalies |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
