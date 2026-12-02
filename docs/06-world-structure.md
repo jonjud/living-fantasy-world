@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, and a few vast major oceans confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, and Earth-like baseline climate with fantastical anomalies confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -22,6 +22,16 @@ At the same time, the world is fantasy. Naturally occurring extraordinary landsc
 The guiding principle is **believable foundations, fantastical exceptions**. A wondrous feature should feel like part of the world's nature, with a place in its ecology or natural history, rather than a random decoration.
 
 The exact causes of extraordinary geography—including any relationship to Natural Magic—remain undecided.
+
+### Climate direction
+
+**Selected direction: Earth-like baseline with fantastical anomalies.**
+
+The planet will have a broadly familiar climate structure: polar and cold regions, temperate zones, and tropical regions, shaped by latitude, elevation, oceans, winds, and other coherent natural factors. Seasonal patterns and regional climates should be understandable rather than arbitrary.
+
+However, this baseline does not restrict the world to Earth's climate or weather. Naturally occurring magical or otherwise extraordinary phenomena may create unusual local or regional conditions—for example, a persistently mist-covered valley, an unexpectedly warm highland, or a place with unusual seasonal behavior. These examples are possibilities, not confirmed locations.
+
+Such exceptions should feel like genuine parts of the planet's natural systems. Their causes, frequency, limits, and relationship to Natural Magic remain undecided.
 
 ## 3. World scale
 
@@ -65,6 +75,7 @@ It does **not** yet decide:
 - The planet's size, shape beyond a conventional planet, or physical parameters.
 - The names, exact shapes, relative sizes, and precise positions of the eight continents. Their broad distribution around the planet is confirmed, but the detailed map is not.
 - The exact number, names, boundaries, and locations of the major oceans; the world will have a few vast major oceans, but their detailed arrangement is undecided.
+- The precise climate map, seasonal calendar, and specific locations or causes of extraordinary climatic anomalies.
 - The number of moons or other celestial bodies.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
@@ -94,6 +105,6 @@ These are future design considerations, not established map facts.
 ## 8. Next questions
 
 1. What are the shapes, relative sizes, and precise positions of the eight continents?
-2. What makes its natural history and geography distinct from Earth's?
-3. How does Natural Magic influence planetary ecology and geological features?
+2. How do the planet's axial tilt, rotation, and orbit shape its seasons and climate?
+3. How does Natural Magic influence planetary ecology, geology, and climate?
 4. What is the world's relationship with its sky, sun, moon, and stars?
