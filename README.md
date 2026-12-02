@@ -42,6 +42,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Major oceans | A few vast major oceans; exact number and arrangement TBD |
 | Climate | Earth-like baseline climate zones with naturally occurring fantastical anomalies |
 | Seasons | Four seasons (Spring, Summer, Autumn, Winter), with regional variation |
+| Day and night | Earth-like sunrise/daylight/sunset/night cycle, with possible local or regional anomalies |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
@@ -70,7 +71,16 @@ living-fantasy-world/
 └── decisions/
     ├── ADR-001-world-direction.md
     ├── ADR-002-integrated-society.md
-    └── ADR-003-natural-magic.md
+    ├── ADR-003-natural-magic.md
+    ├── ADR-004-planetary-world.md
+    ├── ADR-005-hybrid-geography.md
+    ├── ADR-006-vast-world-scale.md
+    ├── ADR-007-eight-continents.md
+    ├── ADR-008-broadly-dispersed-continents.md
+    ├── ADR-009-few-vast-major-oceans.md
+    ├── ADR-010-earth-like-climate-with-fantastical-anomalies.md
+    ├── ADR-011-four-seasons-with-regional-variation.md
+    └── ADR-012-earth-like-day-night-with-local-anomalies.md
 ```
 
 ## Development approach
