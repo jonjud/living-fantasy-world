@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, and vast scale confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, and eight major continents confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -39,9 +39,19 @@ Design implications:
 - A player's life can feel complete without visiting every region.
 - The world must have its own continuity; unexplored places are not simply empty spaces waiting for the player.
 
-The exact physical size, number of continents, travel times, population distribution, and map boundaries remain undecided. Vastness should not be interpreted as a requirement to fill every region with content or simulation.
+The exact physical size, travel times, population distribution, and map boundaries remain undecided. Vastness should not be interpreted as a requirement to fill every region with content or simulation.
 
-## 4. What this decision does—and does not—mean
+## 4. Major continents
+
+**Selected direction: Eight major continents.**
+
+The planet will have eight major continents. This establishes the broad count of its principal landmasses, but does not yet define their names, shapes, sizes, positions, climates, inhabitants, or relative importance.
+
+The eight-continent decision does not prevent the world from also having many islands, archipelagos, peninsulas, inland seas, and smaller landmasses. Whether any of these should be considered subcontinents or distinct geographic regions can be decided when the map takes shape.
+
+The continents should not be designed as eight isolated theme zones. Their climates, coastlines, mountain systems, ecosystems, trade routes, and histories should make sense as parts of one connected planet.
+
+## 5. What this decision does—and does not—mean
 
 It means:
 - The main setting is one planet.
@@ -57,13 +67,13 @@ It does **not** yet decide:
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
 - The world's cosmology or creation story.
 
-## 5. Other realms
+## 6. Other realms
 
 Choosing a single-planet primary world does not require removing other realms or dimensions from the setting's wider cosmology.
 
 However, other realms are not the structural basis of the main world. Their existence, nature, accessibility, and relationship to Natural Magic remain undecided.
 
-## 6. Design implications
+## 7. Design implications
 
 Worldbuilding should begin with the planet as a connected environment.
 
@@ -78,10 +88,10 @@ Future design should consider:
 
 These are future design considerations, not established map facts.
 
-## 7. Next questions
+## 8. Next questions
 
 1. What is the broad geographic composition of the planet?
-2. How many major continents or landmasses should it have?
+2. What are the shapes, relative sizes, and positions of the eight continents?
 3. What makes its natural history and geography distinct from Earth's?
 4. How does Natural Magic influence planetary ecology and geological features?
 5. What is the world's relationship with its sky, sun, moon, and stars?
