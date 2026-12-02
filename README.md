@@ -38,6 +38,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Magic origin | Natural Magic |
 | Geography | Hybrid: coherent natural foundations with fantastical features |
 | World scale | Vast: immense planet with distant, distinct, and not fully known regions |
+| Major continents | Eight |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
