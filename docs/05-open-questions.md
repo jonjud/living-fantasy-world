@@ -2,12 +2,17 @@
 
 This document tracks unresolved topics. An unanswered question is not permission to invent a permanent rule.
 
-## Next topic: World structure
+## World structure
 
-- [ ] What is the world's overall cosmology and physical structure?
-- [ ] How many continents, major landmasses, oceans, or unusual regions exist?
-- [ ] Is the world one planet, a realm, or a larger connected setting?
-- [ ] What makes regions geographically and ecologically distinct?
+The broad planetary framework is established. Remaining questions include:
+
+- [ ] Define the shapes, relative sizes, and positions of the eight continents.
+- [ ] Determine the exact number, names, and arrangement of the major oceans.
+- [ ] Decide the planet's year length, day length, axial tilt, and other relevant physical parameters.
+- [ ] Develop the detailed climate and seasonal patterns of individual regions.
+- [ ] Determine how Natural Magic interacts with geology, climate, ecosystems, and local daylight anomalies.
+- [ ] Define the sky: sun, moon(s), stars, and other visible celestial bodies.
+- [ ] Decide whether other realms exist and how they relate to the primary planet.
 
 ## Peoples and society
 
