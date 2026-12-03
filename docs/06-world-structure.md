@@ -59,7 +59,7 @@ The baseline remains familiar rather than globally unusual. The physical or magi
 
 The planet has **one sun** and **two moons**. This establishes the basic count of these celestial bodies only; it does not yet define their names, physical characteristics, apparent sizes, colors, orbital parameters, or effects.
 
-The planet has **two moons**. This establishes their number only; it does not yet define their names, sizes, colors, orbital paths, apparent brightness, phases, or relative visibility.
+The two moons' names, sizes, colors, orbital paths, apparent brightness, phases, and relative visibility remain undecided.
 
 The two moons are part of the world's natural sky and may eventually influence calendars, tides, navigation, folklore, festivals, and everyday observations. These are design opportunities, not confirmed effects or cultural details.
 
