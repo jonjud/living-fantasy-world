@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, Earth-like baseline climate with fantastical anomalies, four regionally varied seasons, Earth-like day/night with possible local anomalies, two moons, and one sun confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, Earth-like baseline climate with fantastical anomalies, four regionally varied seasons, Earth-like day/night with possible local anomalies, two moons, one sun, and a hybrid natural/fantastical night sky confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -65,6 +65,12 @@ The two moons are part of the world's natural sky and may eventually influence c
 
 The astronomical and physical details—including orbital periods, orbital inclination, distance, mass, tidal effects, and any relationship to Natural Magic—remain undecided. The sun's detailed characteristics, the stars, and the wider celestial structure also require further design.
 
+**Selected sky direction: Familiar stars with fantastical phenomena.**
+
+The ordinary night sky has stars and naturally occurring star patterns as its familiar foundation. Alongside this, extraordinary celestial or atmospheric phenomena may occur in particular places or at particular times. Possible examples include luminous bands or unusual lights across the sky; these are illustrative possibilities, not established features.
+
+The guiding principle is that such phenomena should feel like part of the world's nature rather than arbitrary decoration. Their appearance, causes, frequency, locations, and relationship to Natural Magic remain undecided.
+
 ## 3. World scale
 
 **Selected direction: Vast World.**
@@ -113,7 +119,8 @@ It does **not** yet decide:
 - The precise climate map, length of the year, duration of each season, regional seasonal patterns, and specific locations or causes of extraordinary climatic anomalies.
 - The exact length of a day, axial rotation parameters, or the physical causes and limits of local daylight or darkness anomalies.
 - The two moons' names, sizes, appearance, orbital parameters, and physical or magical effects.
-- The sun's detailed characteristics, the stars, and the wider celestial structure.
+- The sun's detailed characteristics, the specific appearance and arrangement of stars, and the wider celestial structure.
+- The exact forms, causes, frequency, and locations of fantastical night-sky phenomena.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
 - The world's cosmology or creation story.
@@ -147,4 +154,4 @@ These are future design considerations, not established map facts.
 2. How long are the planet's year and day, and how do axial tilt, rotation, and orbit shape its seasons and daylight?
 3. What are the two moons like, and what are their orbits and effects?
 4. How does Natural Magic influence planetary ecology, geology, climate, and local day/night anomalies?
-5. What is the world's wider relationship with its sky and stars?
+5. What are the specific forms and causes of extraordinary sky phenomena, and how do they relate to Natural Magic?
