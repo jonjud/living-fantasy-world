@@ -12,7 +12,7 @@ The broad planetary framework is established. Remaining questions include:
 - [ ] Develop the detailed climate and seasonal patterns of individual regions.
 - [ ] Determine how Natural Magic interacts with geology, climate, ecosystems, and local daylight anomalies.
 - [ ] Define the two moons' names, appearances, orbital characteristics, and possible effects.
-- [ ] Define the sun, stars, and wider celestial structure.
+- [ ] Define the sun's characteristics, the stars, and wider celestial structure.
 - [ ] Decide whether other realms exist and how they relate to the primary planet.
 
 ## Peoples and society
@@ -46,7 +46,7 @@ The broad planetary framework is established. Remaining questions include:
 - [ ] Explore professions and personal progression.
 - [ ] Define relationships and community life.
 - [ ] Decide how quests and authored stories fit without dominating play.
-- [ ] Determine the intended single-player / multiplayer direction.
+- [ ] Define the scope and boundaries of the proposed asynchronous online layer while preserving the single-player experience.
 
 ## Production and technology
 
