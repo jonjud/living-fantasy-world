@@ -44,6 +44,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Seasons | Four seasons (Spring, Summer, Autumn, Winter), with regional variation |
 | Day and night | Earth-like sunrise/daylight/sunset/night cycle, with possible local or regional anomalies |
 | Sun and moons | One sun and two moons; detailed characteristics and effects TBD |
+| Night sky | Familiar stars and star patterns, with possible fantastical phenomena; specific details TBD |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
@@ -82,7 +83,9 @@ living-fantasy-world/
     ├── ADR-010-earth-like-climate-with-fantastical-anomalies.md
     ├── ADR-011-four-seasons-with-regional-variation.md
     ├── ADR-012-earth-like-day-night-with-local-anomalies.md
-    └── ADR-013-two-moons.md
+    ├── ADR-013-two-moons.md
+    ├── ADR-014-one-sun.md
+    └── ADR-015-asynchronous-world-library-proposal.md
 ```
 
 ## Development approach
