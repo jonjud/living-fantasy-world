@@ -43,6 +43,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Climate | Earth-like baseline climate zones with naturally occurring fantastical anomalies |
 | Seasons | Four seasons (Spring, Summer, Autumn, Winter), with regional variation |
 | Day and night | Earth-like sunrise/daylight/sunset/night cycle, with possible local or regional anomalies |
+| Moons | Two; names, appearances, orbits, and effects TBD |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
@@ -80,7 +81,8 @@ living-fantasy-world/
     ├── ADR-009-few-vast-major-oceans.md
     ├── ADR-010-earth-like-climate-with-fantastical-anomalies.md
     ├── ADR-011-four-seasons-with-regional-variation.md
-    └── ADR-012-earth-like-day-night-with-local-anomalies.md
+    ├── ADR-012-earth-like-day-night-with-local-anomalies.md
+    └── ADR-013-two-moons.md
 ```
 
 ## Development approach
