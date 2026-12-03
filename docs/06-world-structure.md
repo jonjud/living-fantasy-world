@@ -1,6 +1,6 @@
 # World Structure
 
-**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, Earth-like baseline climate with fantastical anomalies, four regionally varied seasons, and Earth-like day/night with possible local anomalies confirmed  
+**Status:** Planetary-world model, hybrid geography, vast scale, eight major continents, broadly dispersed continental arrangement, a few vast major oceans, Earth-like baseline climate with fantastical anomalies, four regionally varied seasons, Earth-like day/night with possible local anomalies, and two moons confirmed  
 **Last updated:** 2026-12-03
 
 ## 1. Confirmed direction
@@ -53,6 +53,16 @@ However, the world may contain naturally occurring local or regional phenomena t
 
 The baseline remains familiar rather than globally unusual. The physical or magical causes, frequency, boundaries, and limits of any such anomalies remain undecided. This decision does not establish multi-day daylight or multi-day night as a planetary norm.
 
+### Moons and the sky
+
+**Selected direction: Two moons.**
+
+The planet has **two moons**. This establishes their number only; it does not yet define their names, sizes, colors, orbital paths, apparent brightness, phases, or relative visibility.
+
+The two moons are part of the world's natural sky and may eventually influence calendars, tides, navigation, folklore, festivals, and everyday observations. These are design opportunities, not confirmed effects or cultural details.
+
+The astronomical and physical details—including orbital periods, orbital inclination, distance, mass, tidal effects, and any relationship to Natural Magic—remain undecided. The sun, stars, and wider celestial structure also require further design.
+
 ## 3. World scale
 
 **Selected direction: Vast World.**
@@ -100,7 +110,8 @@ It does **not** yet decide:
 - The exact number, names, boundaries, and locations of the major oceans; the world will have a few vast major oceans, but their detailed arrangement is undecided.
 - The precise climate map, length of the year, duration of each season, regional seasonal patterns, and specific locations or causes of extraordinary climatic anomalies.
 - The exact length of a day, axial rotation parameters, or the physical causes and limits of local daylight or darkness anomalies.
-- The number of moons or other celestial bodies.
+- The two moons' names, sizes, appearance, orbital parameters, and physical or magical effects.
+- The sun's detailed characteristics, the stars, and the wider celestial structure.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
 - Whether portals, planar travel, or other extraordinary forms of travel exist.
 - The world's cosmology or creation story.
@@ -124,12 +135,14 @@ Future design should consider:
 - Natural resources and their distribution.
 - Routes of migration, trade, and travel.
 - How geography influences settlements and cultures without rigidly determining them.
+- How the two moons appear in the sky and whether they influence natural cycles or cultural practices.
 
 These are future design considerations, not established map facts.
 
 ## 8. Next questions
 
 1. What are the shapes, relative sizes, and precise positions of the eight continents?
-2. How long is the planet's year and day, and how do axial tilt, rotation, and orbit shape its seasons and daylight?
-3. How does Natural Magic influence planetary ecology, geology, climate, and local day/night anomalies?
-4. What is the world's relationship with its sky, sun, moon, and stars?
+2. How long are the planet's year and day, and how do axial tilt, rotation, and orbit shape its seasons and daylight?
+3. What are the two moons like, and what are their orbits and effects?
+4. How does Natural Magic influence planetary ecology, geology, climate, and local day/night anomalies?
+5. What is the world's wider relationship with its sky, sun, and stars?
