@@ -11,7 +11,7 @@ The broad planetary framework is established. Remaining questions include:
 - [ ] Decide the planet's year length, day length, axial tilt, and other relevant physical parameters.
 - [ ] Develop the detailed climate and seasonal patterns of individual regions.
 - [ ] Determine how Natural Magic interacts with geology, climate, ecosystems, and local daylight anomalies.
-- [ ] Define the two moons' names, appearances, orbital characteristics, and possible effects.
+- [ ] Define the two moons' names, actual physical sizes, detailed appearances, orbital characteristics, and possible effects. Their apparent size relationship is established: one appears noticeably larger than the other.
 - [ ] Define the sun's characteristics, specific star patterns, and wider celestial structure.
 - [ ] Decide which extraordinary night-sky phenomena exist, where and when they occur, and what causes them.
 - [ ] Decide whether other realms exist and how they relate to the primary planet.
