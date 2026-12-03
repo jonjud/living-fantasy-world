@@ -43,7 +43,7 @@ There is no required heroic destiny. Everyday life is a valid way to play.
 | Climate | Earth-like baseline climate zones with naturally occurring fantastical anomalies |
 | Seasons | Four seasons (Spring, Summer, Autumn, Winter), with regional variation |
 | Day and night | Earth-like sunrise/daylight/sunset/night cycle, with possible local or regional anomalies |
-| Moons | Two; names, appearances, orbits, and effects TBD |
+| Sun and moons | One sun and two moons; detailed characteristics and effects TBD |
 
 See [World Identity](docs/01-world-identity.md), [World Structure](docs/06-world-structure.md), [Society & Peoples](docs/02-society-and-peoples.md), and [Natural Magic](docs/03-natural-magic.md).
 
@@ -105,3 +105,4 @@ New subjects should be designed incrementally and recorded in the relevant docum
 3. Natural Magic: rules, expressions, limitations, and relationship with life.
 4. Civilizations, settlements, and everyday institutions.
 5. World simulation and player-life systems.
+6. Single-player experience and the proposed asynchronous World Library.
