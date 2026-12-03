@@ -57,9 +57,9 @@ The baseline remains familiar rather than globally unusual. The physical or magi
 
 **Selected direction: One sun and two moons.**
 
-The planet has **one sun** and **two moons**. This establishes the basic count of these celestial bodies only; it does not yet define their names, physical characteristics, apparent sizes, colors, orbital parameters, or effects.
+The planet has **one sun** and **two moons**. As seen from the planet's surface, one moon appears noticeably larger than the other. This establishes their apparent size relationship only; it does not determine their actual physical sizes or distances.
 
-The two moons' names, sizes, colors, orbital paths, apparent brightness, phases, and relative visibility remain undecided.
+The moons' names, actual physical sizes, colors, orbital paths, apparent brightness, phases, and relative visibility beyond their apparent size difference remain undecided.
 
 The two moons are part of the world's natural sky and may eventually influence calendars, tides, navigation, folklore, festivals, and everyday observations. These are design opportunities, not confirmed effects or cultural details.
 
@@ -118,7 +118,7 @@ It does **not** yet decide:
 - The exact number, names, boundaries, and locations of the major oceans; the world will have a few vast major oceans, but their detailed arrangement is undecided.
 - The precise climate map, length of the year, duration of each season, regional seasonal patterns, and specific locations or causes of extraordinary climatic anomalies.
 - The exact length of a day, axial rotation parameters, or the physical causes and limits of local daylight or darkness anomalies.
-- The two moons' names, sizes, appearance, orbital parameters, and physical or magical effects.
+- The two moons' names, actual physical sizes, detailed appearances, orbital parameters, and physical or magical effects. Their apparent size relationship—one noticeably larger than the other—is confirmed.
 - The sun's detailed characteristics, the specific appearance and arrangement of stars, and the wider celestial structure.
 - The exact forms, causes, frequency, and locations of fantastical night-sky phenomena.
 - Whether other dimensions or realms exist elsewhere in the wider setting.
